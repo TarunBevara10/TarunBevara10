@@ -1,14 +1,14 @@
 # 👋 Hi there, I'm Tarun Bevara
 
 🎓 **MS in Computer Science @ Central Michigan University**  
-🎯 **Research Assistant | Security Analyst - AI/ML @ Central Michigan University | Ex Senior Analyst - Machine Learning Engineer**   
-🧠 AI/ML - Software Engineer with 3+ years of experience designing agentic and cloud-native ML applications on Azure and AWS. Delivered scalable AI/ML solutions for global clients including McDonald’s and PepsiCo, optimizing model training, deployment, and inference pipelines using modern MLOps and cloud infrastructure.
+🎯 **Research Assistant | AI/ML Engineer - Security @ Central Michigan University | Ex Senior Analyst - Machine Learning Engineer**   
+🧠 AI/ML - Software Engineer with nearly 4 years of experience designing agentic and cloud-native ML applications on Azure and AWS. Delivered scalable AI/ML solutions for global clients including McDonald’s and PepsiCo, optimizing model training, deployment, and inference pipelines using modern MLOps and cloud infrastructure.
 
 ---
 
 ## 🧭 About Me
 
-- 🛡️ Currently working as a Security Analyst - AI/ML @ Central Michigan University
+- 🛡️ Currently working as an AI Software Engineer - Security @ Central Michigan University
 - 👩‍💻 Previously worked as a Senior Analyst - Machine Learning Engineer @ Tiger Analytics (India)
 - 🚀 Currently working on creating large scale AI agents and fine tuning LLM's 
 - 📁 All of my projects are available [here](https://github.com/TarunBevara10?tab=repositories)
@@ -27,7 +27,7 @@ One of them is PIT Tag Impact on Lamprey Movement Using AI-Driven Tracking proje
 
 This study demonstrates how AI-driven behavioral analysis can complement traditional PIT-tag monitoring by offering continuous, fine-grained tracking of aquatic species. The developed framework automates movement detection, reduces manual video review time, and can be adapted for non-invasive behavioral studies or other species tracking. With its modular design—integrating YOLO, BoTSORT, and CVAT—the system lays the groundwork for real-time ecological monitoring in controlled or natural aquatic environments, advancing the use of artificial intelligence in fisheries and conservation science
 
-Currently I'm working on a VIT-(VQ-VAE) based Fashion Designing research problem to convert sketches from an encoder(Transformer) to real clothing using decoder (VQ-VAE).
+Currently Im doing my research on Bias Induced Hallucinations in Large Language Models, involving evaluation methodologies, mitigation strategies, and detection methods!
 
 
 ---
