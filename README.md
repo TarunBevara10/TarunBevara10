@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Tarun Bevara
 
 🎓 **MS in Computer Science @ Central Michigan University**  
-🎯 **Research Assistant | AI/ML Engineer - Security @ Central Michigan University | Ex Senior Analyst - Machine Learning Engineer**   
+🎯 **AI/ML Research Engineer | AI Software Engineer - Security @ Central Michigan University
 🧠 AI/ML - Software Engineer with nearly 4 years of experience designing agentic and cloud-native ML applications on Azure and AWS. Delivered scalable AI/ML solutions for global clients including McDonald’s and PepsiCo, optimizing model training, deployment, and inference pipelines using modern MLOps and cloud infrastructure.
 
 ---
